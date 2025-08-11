@@ -1,8 +1,13 @@
+import { Toaster } from 'sonner'
+import UserSearch from './components/UserSearch'
+
 const App = () => {
   return (
-    <>
-      <h1>Hello world</h1>
-    </>
+    <div className='container'>
+      <h1>GitHub Finder</h1>
+      <UserSearch />
+      <Toaster position='top-center' />
+    </div>
   )
 }
 
